@@ -9,3 +9,5 @@
 * 회원은 숙소 예약 및 숙소 취소가 가능하다.
 
 ## E-R 다이어그램
+
+![airbnb-2022-05-25-1533](https://user-images.githubusercontent.com/59705184/170202478-d8675f15-6996-4c6f-b316-10c40d1cb7b7.png)
